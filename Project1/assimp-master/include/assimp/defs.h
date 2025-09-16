@@ -75,7 +75,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  *    ASSIMP_BUILD_NO_COMPRESSED_IFC
  *      - Disable support for IFCZIP files (unzip)
  */
-//////////////////////////////////////////////////////////////////////////
+//////////////////////////////////
 
 #ifndef ASSIMP_BUILD_NO_COMPRESSED_X
 #  define ASSIMP_BUILD_NEED_Z_INFLATE
